@@ -1,0 +1,15 @@
+body {
+    text-align: center;
+    margin-top: 150px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: #3d3d3d;
+    color: white;
+    height: 100vh;
+}
+
+input {
+    margin: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    width: 120px
+}
